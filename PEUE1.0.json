@@ -1,0 +1,5924 @@
+[
+  {
+    "type": "parameter_extraction",
+    "title": "基础完整参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 1,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含扩散阶段参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在930°C渗碳，要求表面碳浓度0.75 wt.%，有效硬化层深度0.9 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.9 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 2,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "12Cr2Ni4齿轮渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12Cr2Ni4在950°C渗碳至表面碳含量0.7 wt.%，硬化层深度1.2 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "950 °C",
+      "C_target": "0.7 wt.%",
+      "有效硬化层深度": "1.2 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 3,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "高浓度目标",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在920°C渗碳至表面碳浓度0.85 wt.%，有效硬化层深度0.6 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "920 °C",
+      "C_target": "0.85 wt.%",
+      "有效硬化层深度": "0.6 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 4,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "深层渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "18CrNiMo7-6在940°C渗碳至表面碳浓度0.75 wt.%，有效硬化层深度1.8 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "18CrNiMo7-6",
+      "温度": "940 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "1.8 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 5,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "低浓度目标",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "SAE8620在925°C渗碳至表面碳浓度0.6 wt.%，有效硬化层深度0.8 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SAE8620",
+      "温度": "925 °C",
+      "C_target": "0.6 wt.%",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 6,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "浅层渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在980°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度0.3 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "980 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.3 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 7,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "中温渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12Cr2Ni4在880°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "880 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 8,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "大深度高浓度",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳至表面碳浓度0.9 wt.%，有效硬化层深度1.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.9 wt.%",
+      "有效硬化层深度": "1.5 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 9,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "最低温渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在780°C渗碳至表面碳浓度0.7 wt.%，有效硬化层深度0.4 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "780 °C",
+      "C_target": "0.7 wt.%",
+      "有效硬化层深度": "0.4 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 10,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "12Cr2Ni4浅层低浓度",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12Cr2Ni4在930°C渗碳至表面碳浓度0.65 wt.%，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "930 °C",
+      "C_target": "0.65 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 11,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含脉冲约束",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在960°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度1.0 mm，最大脉冲数50"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "960 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "1.0 mm",
+      "最大脉冲数": "50"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 12,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "16MnCr5渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "16MnCr5在920°C渗碳至表面碳浓度0.75 wt.%，有效硬化层深度0.7 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "16MnCr5",
+      "温度": "920 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.7 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 13,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "全程高温深层",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在1050°C渗碳至表面碳浓度0.7 wt.%，有效硬化层深度1.6 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "1050 °C",
+      "C_target": "0.7 wt.%",
+      "有效硬化层深度": "1.6 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 14,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "30CrMnTi渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "30CrMnTi在940°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度0.9 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "30CrMnTi",
+      "温度": "940 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.9 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 15,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "精确到小数点后三位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳至表面碳浓度0.825 wt.%，有效硬化层深度0.55 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.825 wt.%",
+      "有效硬化层深度": "0.55 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 16,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含乙炔流量参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在930°C渗碳，乙炔流量5 L/h，表面碳浓度0.8 wt.%，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "乙炔流量": "5 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 17,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "20CrNi2Mo渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrNi2Mo在900°C渗碳至表面碳浓度0.78 wt.%，有效硬化层深度1.0 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrNi2Mo",
+      "温度": "900 °C",
+      "C_target": "0.78 wt.%",
+      "有效硬化层深度": "1.0 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 18,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "12Cr2Ni4中层高浓度",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12Cr2Ni4在950°C渗碳至表面碳浓度0.85 wt.%，有效硬化层深度0.8 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "950 °C",
+      "C_target": "0.85 wt.%",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 19,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "大深度低浓度",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在930°C渗碳至表面碳浓度0.6 wt.%，有效硬化层深度1.8 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.6 wt.%",
+      "有效硬化层深度": "1.8 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 20,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "17CrNiMo6渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "17CrNiMo6在920°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度1.2 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "17CrNiMo6",
+      "温度": "920 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "1.2 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 21,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含乙炔流量与脉冲数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，乙炔流量4 L/h，最大脉冲数40，表面碳浓度0.8 wt.%，有效硬化层深度0.6 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.6 mm",
+      "乙炔流量": "4 L/h",
+      "最大脉冲数": "40"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 22,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "SAE8822渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "SAE8822在930°C渗碳至表面碳浓度0.7 wt.%，有效硬化层深度1.0 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SAE8822",
+      "温度": "930 °C",
+      "C_target": "0.7 wt.%",
+      "有效硬化层深度": "1.0 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 23,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含强渗扩散时间",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，强渗时间120 min，扩散时间60 min，乙炔流量5 L/h"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "强渗时间": "120 min",
+      "扩散时间": "60 min",
+      "乙炔流量": "5 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 24,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "15CrNi6渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "15CrNi6在940°C渗碳至表面碳浓度0.75 wt.%，有效硬化层深度0.9 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "15CrNi6",
+      "温度": "940 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.9 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 25,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含脉冲周期约束",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在960°C渗碳，脉冲周期30 s，乙炔流量6 L/h，表面碳浓度0.8 wt.%，有效硬化层深度0.7 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "960 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.7 mm",
+      "乙炔流量": "6 L/h",
+      "脉冲周期": "30 s"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 26,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "18Cr2Ni4W渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "18Cr2Ni4W在900°C渗碳至表面碳浓度0.85 wt.%，有效硬化层深度1.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "18Cr2Ni4W",
+      "温度": "900 °C",
+      "C_target": "0.85 wt.%",
+      "有效硬化层深度": "1.5 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 27,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含氮气流量参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在930°C渗碳，氮气流量10 L/h，乙炔流量3 L/h，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "有效硬化层深度": "0.5 mm",
+      "乙炔流量": "3 L/h",
+      "氮气流量": "10 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 28,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "20MnCr5渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20MnCr5在925°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度0.6 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20MnCr5",
+      "温度": "925 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.6 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 29,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含扩散阶段乙炔流量",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12Cr2Ni4在940°C渗碳，强渗乙炔流量5 L/h，扩散乙炔流量2 L/h，表面碳浓度0.8 wt.%"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "940 °C",
+      "C_target": "0.8 wt.%",
+      "强渗乙炔流量": "5 L/h",
+      "扩散乙炔流量": "2 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 30,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "20CrNiMo渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrNiMo在920°C渗碳至表面碳浓度0.75 wt.%，有效硬化层深度0.8 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrNiMo",
+      "温度": "920 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 31,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含脉冲数与乙炔流量",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，最大脉冲数60，乙炔流量5 L/h，表面碳浓度0.8 wt.%，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "最大脉冲数": "60",
+      "乙炔流量": "5 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 32,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "38CrMoAl渗氮（区别于渗碳）",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "38CrMoAl在520°C渗氮至表面硬度≥900 HV，渗氮层深度0.4 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "38CrMoAl",
+      "温度": "520 °C",
+      "渗氮层深度": "0.4 mm",
+      "表面硬度": "≥900 HV"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 33,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "超深层渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrNi2Mo在980°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度2.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrNi2Mo",
+      "温度": "980 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "2.5 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 34,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含炉压参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，炉压15 Pa，乙炔流量4 L/h，表面碳浓度0.8 wt.%，有效硬化层深度0.6 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.6 mm",
+      "乙炔流量": "4 L/h",
+      "炉压": "15 Pa"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 35,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "SAE4320渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "SAE4320在930°C渗碳至表面碳浓度0.7 wt.%，有效硬化层深度1.0 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SAE4320",
+      "温度": "930 °C",
+      "C_target": "0.7 wt.%",
+      "有效硬化层深度": "1.0 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 36,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "中碳钢碳氮共渗",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "40Cr在860°C碳氮共渗至表面碳浓度0.85 wt.%，有效硬化层深度0.6 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "40Cr",
+      "温度": "860 °C",
+      "C_target": "0.85 wt.%",
+      "有效硬化层深度": "0.6 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 37,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含强渗扩散时间与温度",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C强渗60 min，930°C扩散30 min，乙炔流量4 L/h"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "强渗温度": "950 °C",
+      "强渗时间": "60 min",
+      "扩散温度": "930 °C",
+      "扩散时间": "30 min",
+      "乙炔流量": "4 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 38,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "8620渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "8620在925°C渗碳至表面碳浓度0.65 wt.%，有效硬化层深度0.9 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SAE8620",
+      "温度": "925 °C",
+      "C_target": "0.65 wt.%",
+      "有效硬化层深度": "0.9 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 39,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含乙炔与氮气流量",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12Cr2Ni4在950°C渗碳，乙炔流量5 L/h，氮气流量8 L/h，表面碳浓度0.8 wt.%，有效硬化层深度0.7 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.7 mm",
+      "乙炔流量": "5 L/h",
+      "氮气流量": "8 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 40,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "17CrNiMo6深层高浓度",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "17CrNiMo6在940°C渗碳至表面碳浓度0.9 wt.%，有效硬化层深度1.6 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "17CrNiMo6",
+      "温度": "940 °C",
+      "C_target": "0.9 wt.%",
+      "有效硬化层深度": "1.6 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 41,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含丙炔流量",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，丙炔流量3 L/h，表面碳浓度0.8 wt.%，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "丙炔流量": "3 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 42,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "20CrMnTi两段渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi一段960°C渗碳60 min，二段920°C渗碳120 min，表面碳浓度0.8 wt.%"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "一段温度": "960 °C",
+      "一段时间": "60 min",
+      "二段温度": "920 °C",
+      "二段时间": "120 min",
+      "C_target": "0.8 wt.%"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 43,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含载气流量参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在930°C渗碳，载气（N2）流量15 L/h，乙炔流量5 L/h，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "有效硬化层深度": "0.5 mm",
+      "乙炔流量": "5 L/h",
+      "载气流量": "15 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 44,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "SCr420渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "SCr420在930°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度0.7 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SCr420",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.7 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 45,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "复合脉冲参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，脉冲周期25 s，脉冲占空比50%，乙炔流量5 L/h，表面碳浓度0.8 wt.%"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "乙炔流量": "5 L/h",
+      "脉冲周期": "25 s",
+      "脉冲占空比": "50%"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 46,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "25CrMo4渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "25CrMo4在930°C渗碳至表面碳浓度0.7 wt.%，有效硬化层深度1.2 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "25CrMo4",
+      "温度": "930 °C",
+      "C_target": "0.7 wt.%",
+      "有效硬化层深度": "1.2 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 47,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含氢气流量参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，H2流量5 L/h，乙炔流量4 L/h，表面碳浓度0.75 wt.%，有效硬化层深度0.6 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.6 mm",
+      "乙炔流量": "4 L/h",
+      "氢气流量": "5 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 48,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "三种渗碳气体流量",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，C2H2流量4 L/h，N2流量10 L/h，H2流量3 L/h，表面碳浓度0.8 wt.%"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "乙炔流量": "4 L/h",
+      "氮气流量": "10 L/h",
+      "氢气流量": "3 L/h"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 49,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "12CrNi3渗碳",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12CrNi3在950°C渗碳至表面碳浓度0.8 wt.%，有效硬化层深度0.9 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12CrNi3",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.9 mm"
+    },
+    "difficulty": "标准",
+    "note": "",
+    "id": 50,
+    "source": "1_标准表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "口语化省略钢种",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "用20CrMnTi做渗碳，搞到0.8mm深，温度950左右"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "模糊",
+    "note": "省略C_target，深度隐含为有效硬化层深度",
+    "id": 51,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "非标准温度单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在1823℉渗碳，表面碳浓度0.8个点，有效硬化层深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "995 °C (℉→℃换算)",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "华氏度需要单位换算",
+    "id": 52,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "同义词\"C_target\"",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950度渗到表面0.8的碳，层深0.5"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"渗到表面0.8的碳\"为非标准表述，\"层深\"为有效硬化层深度简称",
+    "id": 53,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "非标准深度单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，深度500μm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "μm需换算为mm",
+    "id": 54,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "缺失温度单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12Cr2Ni4在930渗碳，目标表面碳浓度0.75，深度1.2mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "930 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "1.2 mm"
+    },
+    "difficulty": "模糊",
+    "note": "温度缺单位，需按默认°C处理",
+    "id": 55,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "口语化同义词",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "搞一个20CrMnTi的齿轮，950度渗碳，表面含碳量0.8，深度半毫米"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"含碳量\"同义词，\"半毫米\"口语化表述",
+    "id": 56,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "非标准碳浓度单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳到8000ppm碳，有效硬化层深度0.6mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.6 mm"
+    },
+    "difficulty": "模糊",
+    "note": "ppm需换算为wt.%",
+    "id": 57,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "参数顺序混乱+口语",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "给我算一下，20CrMnTi，层深1.0mm，950°C，表面碳搞到0.75"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "1.0 mm"
+    },
+    "difficulty": "模糊",
+    "note": "参数乱序，\"表面碳搞到\"为口语化表述",
+    "id": 58,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "英文混合单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi carburizing at 950°C, target surface carbon 0.8 wt.%, case depth 0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "中英文混合",
+    "id": 59,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "范围表述",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在930-950°C渗碳，表面碳浓度0.75-0.8，有效硬化层深度大概0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "940 °C (取中值)",
+      "C_target": "0.775 wt.% (取中值)",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "范围表述需取中值或合理默认值",
+    "id": 60,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "深度表述歧义",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，表面碳浓度0.8wt%，淬硬层深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"淬硬层深度\"为有效硬化层深度的同义表述",
+    "id": 61,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "英文钢种编号",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "AISI 8620 at 925°C carburizing, surface carbon 0.65 wt.%, effective case depth 0.9mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SAE8620",
+      "温度": "925 °C",
+      "C_target": "0.65 wt.%",
+      "有效硬化层深度": "0.9 mm"
+    },
+    "difficulty": "模糊",
+    "note": "AISI 8620需映射为SAE8620",
+    "id": 62,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "纯口语无单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "老料20CrMnTi，950度渗，表面碳0.8，渗到0.5深就行"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"老料\"为口语化修饰词，需忽略；\"渗到0.5深\"缺单位",
+    "id": 63,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "缺失一个参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，有效硬化层深度0.8mm，帮我看看要多久"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "模糊",
+    "note": "缺失C_target，可视为仅需计算时间的简化请求",
+    "id": 64,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "非标准碳单位(重量百分比省略)",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi 950C carb，碳0.8，深度0.5"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "中英文混写，参数极简",
+    "id": 65,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "日标钢种",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "SCM420在930°C渗碳到表面碳浓度0.8%，有效硬化层深度0.7mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SCM420",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.7 mm"
+    },
+    "difficulty": "模糊",
+    "note": "JIS标准钢种号，需正确识别",
+    "id": 66,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "德标钢种",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20MnCr5在940°C渗碳，表面碳浓度0.75，硬化层深度0.6mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20MnCr5",
+      "温度": "940 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.6 mm"
+    },
+    "difficulty": "模糊",
+    "note": "DIN标准钢种",
+    "id": 67,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "分数表述",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950度渗碳，表面碳浓度0.8，深度大概半个毫米"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"半个毫米\"分数表述需解析",
+    "id": 68,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "自硬性要求替代浓度",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在930°C渗碳，要求表面硬度达到900HV以上，有效硬化层深度0.8mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "有效硬化层深度": "0.8 mm",
+      "表面硬度": "≥900 HV"
+    },
+    "difficulty": "模糊",
+    "note": "用户以硬度要求替代碳浓度目标，需通过Krauss模型逆向估算C_target",
+    "id": 69,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "多参数同义混用",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi材质，950度渗碳工艺，表面碳势0.8，渗层0.5，硬化层深度要求0.5"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"碳势\"同义词，\"渗层\"和\"硬化层深度\"同一参数重复表述",
+    "id": 70,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "温度用开尔文",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在1223K渗碳至表面碳浓度0.8 wt.%，有效硬化层深度0.5 mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C (K→℃换算)",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "开尔文需换算为摄氏度",
+    "id": 71,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "碳浓度百分号省略",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，表面碳到0.8个百分点，有效硬化层深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"0.8个百分点\"为非标准表述",
+    "id": 72,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "中文数字表述",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "二十铬锰钛在九百五十度渗碳，表面碳浓度百分之零点八，有效硬化层深度零点五毫米"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "全中文数字表述，需识别汉字数字",
+    "id": 73,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "隐含深度单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "12Cr2Ni4在930°C渗碳，表面碳浓度0.8%，深度1.2"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "1.2 mm"
+    },
+    "difficulty": "模糊",
+    "note": "深度缺单位，根据上下文推断为mm",
+    "id": 74,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "工艺名称替代表述",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi真空渗碳，要求表面碳浓度0.8%，渗层0.5mm，950°C"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"真空渗碳\"描述了工艺类型，\"渗层\"为有效硬化层深度的同义词",
+    "id": 75,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "质量分数vs重量百分比混用",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳至表面碳质量分数0.8%，硬化层深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"质量分数\"等价于wt.%，需正确关联",
+    "id": 76,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "缺失乙炔流量单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，乙炔流量5，表面碳浓度0.8 wt.%，有效硬化层深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "乙炔流量": "5 L/h"
+    },
+    "difficulty": "模糊",
+    "note": "乙炔流量缺单位，需按默认L/h处理",
+    "id": 77,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "汉语拼音混入",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C shen tan，表面碳浓度0.8%，shen ceng 0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"shen tan\"为渗碳拼音，\"shen ceng\"为渗层拼音",
+    "id": 78,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "范围表述取近似",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C左右渗碳，表面碳浓度约0.8，深度大概0.5左右"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"左右\"\"大概\"\"约\"为近似修饰词，取给定值为准",
+    "id": 79,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "碳浓度和硬度同时给出",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在930°C渗碳，表面碳浓度0.8%，表面硬度要求≥58HRC，有效硬化层深度0.8mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.8 mm",
+      "表面硬度": "≥58 HRC"
+    },
+    "difficulty": "模糊",
+    "note": "同时给出了碳浓度和硬度要求，可能冗余也可能用于交叉验证",
+    "id": 80,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "泊车零件渗碳（行业术语）",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi齿轮渗碳，950°C，碳势0.8，层深0.5-0.8mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.65 mm (取中值)"
+    },
+    "difficulty": "模糊",
+    "note": "\"碳势\"替代碳浓度，层深范围为行业常见表述",
+    "id": 81,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "含冷却方式",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，直接淬火，表面碳浓度0.8%，有效硬化层深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "冷却方式": "直接淬火"
+    },
+    "difficulty": "模糊",
+    "note": "\"直接淬火\"为冷却方式，需作为附加参数提取",
+    "id": 82,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "碳浓度用mass%表述",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi carburized at 950°C to 0.8 mass% carbon, case depth 0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"mass%\"与\"wt.%\"等价",
+    "id": 83,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "缺失钢种但从零件推断",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20Cr齿轮渗碳，950°C，表面碳浓度0.8%，硬化层深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20Cr",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"20Cr\"与\"20CrMnTi\"相似但不同，需精确匹配",
+    "id": 84,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "参数被非技术内容打断",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "王工你好，上次那个20CrMnTi的零件，950°C渗碳到0.8%，深度0.5mm，麻烦帮我算一下"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "社交用语需过滤，\"王工\"\"麻烦\"等非参数噪声",
+    "id": 85,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "隐含脉冲约束",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，表面碳浓度0.8%，有效硬化层深度0.5mm，脉冲次数别太多"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"脉冲次数别太多\"为模糊约束，无法提取精确数值，需忽略或询问",
+    "id": 86,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "德标钢种DIN 20MnCr5",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20MnCr5（DIN）在930°C渗碳至表面碳浓度0.75wt.%，有效硬化层深度0.6mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20MnCr5",
+      "温度": "930 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.6 mm"
+    },
+    "difficulty": "模糊",
+    "note": "DIN标注的20MnCr5与DIN 20MnCr5为同一钢种",
+    "id": 87,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "英制深度单位",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi at 950°C carburizing, surface carbon 0.8 wt.%, case depth 0.02 inch"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm (inch→mm换算)"
+    },
+    "difficulty": "模糊",
+    "note": "inch需换算为mm",
+    "id": 88,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "中日标钢种对照",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "SCM420H在930°C渗碳至表面碳浓度0.8%，有效硬化层深度0.7mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SCM420H",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.7 mm"
+    },
+    "difficulty": "模糊",
+    "note": "SCM420H为JIS标准，H后缀表示淬透性保证",
+    "id": 89,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "参数重叠冗余",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi，950°C渗碳，要求有效硬化层深度0.5mm，渗碳层深度0.5mm，表面碳浓度0.8%"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"有效硬化层深度\"与\"渗碳层深度\"为同一参数重复表述",
+    "id": 90,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "温度用华氏度无换算提示",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi at 1742°F carburizing, surface carbon 0.8 wt.%, case depth 0.02 in"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C (℉→℃)",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm (inch→mm)"
+    },
+    "difficulty": "模糊",
+    "note": "同时需换算温度单位和深度单位",
+    "id": 91,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "渗碳介质替换表述",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C气体渗碳，富化气C3H8流量3L/min，表面碳浓度0.8%，层深0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "丙烷流量": "3 L/min"
+    },
+    "difficulty": "模糊",
+    "note": "C3H8为丙烷，单位L/min需记录",
+    "id": 92,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "渗碳淬火复合工艺",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi渗碳淬火，950°C渗碳，淬火油温60°C，表面碳浓度0.8%，有效硬化层深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "淬火油温": "60 °C"
+    },
+    "difficulty": "模糊",
+    "note": "\"渗碳淬火\"为复合工艺，淬火油温为附加参数",
+    "id": 93,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "数值带千分位分隔符",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，碳浓度0.8wt%，深度0.5mm，乙炔流量1,200 mL/min"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "乙炔流量": "1.2 L/h (1200 mL/min→1.2 L/h)"
+    },
+    "difficulty": "模糊",
+    "note": "千分位分隔符和单位换算（mL/min→L/h）",
+    "id": 94,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "技术文档风格参数表格",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "材料：20CrMnTi；工艺：真空渗碳；温度：950°C；表面碳浓度：0.8wt%；有效硬化层深度：0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "分号分隔的键值对格式，类似技术文档表格",
+    "id": 95,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "缺失深度+参数隐含",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi齿轮需要做浅层渗碳，950°C，碳浓度0.8%"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.3 mm (浅层渗碳典型值)"
+    },
+    "difficulty": "模糊",
+    "note": "\"浅层渗碳\"隐含深度为0.2-0.4mm，取典型值0.3mm",
+    "id": 96,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "需求矛盾表述",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950°C渗碳，表面碳浓度要低一点但不能低于0.8%，深度0.5mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "\"低一点但不能低于0.8%\"为矛盾表述，取下限值0.8%",
+    "id": 97,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "邮件格式含参数",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "主题：关于20CrMnTi渗碳工艺参数。李工你好，请按950°C、表面碳浓度0.8wt%、有效硬化层深度0.5mm设计。"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "邮件格式文本，参数在问候语中",
+    "id": 98,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "参数中带正负公差",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi在950±5°C渗碳，表面碳浓度0.8±0.02wt%，有效硬化层深度0.5±0.05mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "模糊",
+    "note": "带公差表述，取名义值，公差范围可省略",
+    "id": 99,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "全程英文 + 非标钢种表述",
+    "inputs": [
+      {
+        "turn": 0,
+        "text": "20CrMnTi vacuum carburizing at 1223K, target surface carbon content 0.8 percent by mass, effective case depth 500 microns, C2H2 flow rate 5 L/h"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C (K→℃)",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm (μm→mm)",
+      "乙炔流量": "5 L/h"
+    },
+    "difficulty": "模糊",
+    "note": "全英文，需同时换算温度(K→℃)和单位(μm→mm)",
+    "id": 100,
+    "source": "2_模糊表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "分步指定参数",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳"
+      },
+      {
+        "turn": 2,
+        "text": "有效硬化层深度0.5 mm"
+      },
+      {
+        "turn": 3,
+        "text": "表面碳浓度0.8 wt.%\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 三轮逐步补全参数，需跨轮汇总"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "三轮逐步补全参数，需跨轮汇总",
+    "id": 101,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "补充钢种",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "材料是20CrMnTi\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 首轮缺钢种，次轮补充"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "首轮缺钢种，次轮补充",
+    "id": 102,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "修正温度",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在980°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "温度改成950°C\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮修正首轮指定的温度值"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮修正首轮指定的温度值",
+    "id": 103,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "修正深度",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.3mm"
+      },
+      {
+        "turn": 2,
+        "text": "太浅了，改成0.8mm\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.8 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮修正深度，\"改成\"指向有效硬化层深度"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮修正深度，\"改成\"指向有效硬化层深度",
+    "id": 104,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "修正碳浓度",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.7%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "表面碳浓度提高到0.85\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.85 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮修正C_target，增量变化"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.85 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮修正C_target，增量变化",
+    "id": 105,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "逐步构建完整参数",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "帮我设计一个20CrMnTi的渗碳工艺"
+      },
+      {
+        "turn": 2,
+        "text": "温度950°C"
+      },
+      {
+        "turn": 3,
+        "text": "表面碳浓度0.8%，深度0.5mm\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 三轮逐步补充，首轮仅指定钢种"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "三轮逐步补充，首轮仅指定钢种",
+    "id": 106,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "双向修正参数",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.6mm"
+      },
+      {
+        "turn": 2,
+        "text": "深度还是改回0.5吧"
+      },
+      {
+        "turn": 3,
+        "text": "温度也降低到930\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 930 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮修正深度，第三轮修正温度，多个修正叠加"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮修正深度，第三轮修正温度，多个修正叠加",
+    "id": 107,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "换材料",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "换成12Cr2Ni4\n   - **标准参数集**：\n     - 钢种: 12Cr2Ni4\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮更换钢种，其他参数继承"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮更换钢种，其他参数继承",
+    "id": 108,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "分轮澄清歧义",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "950°C渗碳到0.8mm"
+      },
+      {
+        "turn": 2,
+        "text": "材料20CrMnTi，我说的是有效硬化层深度"
+      },
+      {
+        "turn": 3,
+        "text": "表面碳浓度0.8%\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.8 mm\n   - **难度**: 多轮递进\n   - **备注**: 首轮歧义（0.8mm可能是深度或碳浓度），次轮澄清深度含义"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "首轮歧义（0.8mm可能是深度或碳浓度），次轮澄清深度含义",
+    "id": 109,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "多步修正温度单位",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950渗碳到表面碳浓度0.8，深度0.5"
+      },
+      {
+        "turn": 2,
+        "text": "温度是950°C不是950℉\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮澄清温度单位，防止误判为华氏度"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮澄清温度单位，防止误判为华氏度",
+    "id": 110,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "先问后算",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi的Ac3温度是多少？"
+      },
+      {
+        "turn": 2,
+        "text": "那在950°C渗碳到0.8%碳浓度，有效硬化层深度0.5mm\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 首轮为知识问答非参数请求，次轮为实际参数请求，需过滤首轮"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "首轮为知识问答非参数请求，次轮为实际参数请求，需过滤首轮",
+    "id": 111,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "增量约束",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "最大脉冲数不要超过30\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n     - 最大脉冲数: 30\n   - **难度**: 多轮递进\n   - **备注**: 次轮添加额外约束参数"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "最大脉冲数": "30"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮添加额外约束参数",
+    "id": 112,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "多轮深度微调",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在930°C渗碳到表面碳浓度0.75%，有效硬化层深度0.9mm"
+      },
+      {
+        "turn": 2,
+        "text": "加深到1.0mm"
+      },
+      {
+        "turn": 3,
+        "text": "还是回到0.9吧\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 930 °C\n     - C_target: 0.75 wt.%\n     - 有效硬化层深度: 0.9 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮加深，第三轮回退首轮值，需跟踪最新有效修改"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.9 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮加深，第三轮回退首轮值，需跟踪最新有效修改",
+    "id": 113,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "新增乙炔流量参数",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%"
+      },
+      {
+        "turn": 2,
+        "text": "有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 3,
+        "text": "乙炔流量控制在3L/h\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n     - 乙炔流量: 3 L/h\n   - **难度**: 多轮递进\n   - **备注**: 三轮分别指定核心参数和额外约束"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "乙炔流量": "3 L/h"
+    },
+    "difficulty": "多轮递进",
+    "note": "三轮分别指定核心参数和额外约束",
+    "id": 114,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "对比场景切换需求",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "如果换成12Cr2Ni4呢？\n   - **标准参数集**：\n     - 钢种: 12Cr2Ni4\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮仅更换钢种做对比，其他参数完全继承首轮"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮仅更换钢种做对比，其他参数完全继承首轮",
+    "id": 115,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "否定修正",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.6mm"
+      },
+      {
+        "turn": 2,
+        "text": "不是0.6，是0.5\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: \"不是X，是Y\"的否定修正模式"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "\"不是X，是Y\"的否定修正模式",
+    "id": 116,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "多参数联合修正",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "温度降到930，深度加深到0.8\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 930 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.8 mm\n   - **难度**: 多轮递进\n   - **备注**: 单轮同时修正两个参数"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "单轮同时修正两个参数",
+    "id": 117,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "分轮确认后执行",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%"
+      },
+      {
+        "turn": 2,
+        "text": "有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 3,
+        "text": "确认，开始计算\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 第三轮为确认指令，不修改参数"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "第三轮为确认指令，不修改参数",
+    "id": 118,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "先输出参数再补充",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C，目标碳浓度0.8，深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "等一下，我说的是有效硬化层深度不是总渗碳深度"
+      },
+      {
+        "turn": 3,
+        "text": "算了，就按0.5mm算\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮澄清参数含义，第三轮确认原始值"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮澄清参数含义，第三轮确认原始值",
+    "id": 119,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "多轮交替修正",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "改成930°C"
+      },
+      {
+        "turn": 3,
+        "text": "深度改到0.7"
+      },
+      {
+        "turn": 4,
+        "text": "碳浓度改为0.75\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 930 °C\n     - C_target: 0.75 wt.%\n     - 有效硬化层深度: 0.7 mm\n   - **难度**: 多轮递进\n   - **备注**: 四轮逐一修正每个参数，逐步累积变更"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.7 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "四轮逐一修正每个参数，逐步累积变更",
+    "id": 120,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "完全推翻重新指定",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "算了，全部改掉。12Cr2Ni4，930°C，碳浓度0.75%，深度0.8mm\n   - **标准参数集**：\n     - 钢种: 12Cr2Ni4\n     - 温度: 930 °C\n     - C_target: 0.75 wt.%\n     - 有效硬化层深度: 0.8 mm\n   - **难度**: 多轮递进\n   - **备注**: \"全部改掉\"表示完全替换所有参数"
+      }
+    ],
+    "expected_params": {
+      "钢种": "12Cr2Ni4",
+      "温度": "930 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.8 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "\"全部改掉\"表示完全替换所有参数",
+    "id": 121,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "逐步添加附加参数",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳，表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "乙炔流量5L/h"
+      },
+      {
+        "turn": 3,
+        "text": "最大脉冲数50"
+      },
+      {
+        "turn": 4,
+        "text": "氮气流量8L/h\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n     - 乙炔流量: 5 L/h\n     - 最大脉冲数: 50\n     - 氮气流量: 8 L/h\n   - **难度**: 多轮递进\n   - **备注**: 四轮逐步添加附加参数，需累积所有约束"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "乙炔流量": "5 L/h",
+      "最大脉冲数": "50",
+      "氮气流量": "8 L/h"
+    },
+    "difficulty": "多轮递进",
+    "note": "四轮逐步添加附加参数，需累积所有约束",
+    "id": 122,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "添加参数后又删除",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳，表面碳浓度0.8%，有效硬化层深度0.5mm，乙炔流量5L/h"
+      },
+      {
+        "turn": 2,
+        "text": "算了不要乙炔了\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 次轮取消乙炔流量参数，需从参数集中移除"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "次轮取消乙炔流量参数，需从参数集中移除",
+    "id": 123,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "先后给出两个独立的乙炔流量值",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳，乙炔流量5L/h"
+      },
+      {
+        "turn": 2,
+        "text": "不对，乙炔流量改成3L/h"
+      },
+      {
+        "turn": 3,
+        "text": "算了还是5L/h吧\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - 乙炔流量: 5 L/h\n   - **难度**: 多轮递进\n   - **备注**: 乙炔流量三次变化，以最后一次为准"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "乙炔流量": "5 L/h"
+    },
+    "difficulty": "多轮递进",
+    "note": "乙炔流量三次变化，以最后一次为准",
+    "id": 124,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "反问后修正",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到0.8%"
+      },
+      {
+        "turn": 2,
+        "text": "深度呢？"
+      },
+      {
+        "turn": 3,
+        "text": "哦对，深度0.5mm\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 系统反问后用户补充深度参数"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "系统反问后用户补充深度参数",
+    "id": 125,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "钢种换回再换回",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "换成12Cr2Ni4"
+      },
+      {
+        "turn": 3,
+        "text": "算了，20CrMnTi更适合\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 钢种经历20CrMnTi→12Cr2Ni4→20CrMnTi，以最终值为准"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "钢种经历20CrMnTi→12Cr2Ni4→20CrMnTi，以最终值为准",
+    "id": 126,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "碳浓度以不同形式修正",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳，表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "高一点，0.85"
+      },
+      {
+        "turn": 3,
+        "text": "好像太高了，降到0.82\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.82 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: \"高一点\"为相对调整，第三次精确修正，以最终值为准"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.82 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "\"高一点\"为相对调整，第三次精确修正，以最终值为准",
+    "id": 127,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "需求完全改变（换零件）",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%，有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 2,
+        "text": "不是这个零件，是另一个，SCM420在930°C渗碳，碳浓度0.75%，深度0.7mm\n   - **标准参数集**：\n     - 钢种: SCM420\n     - 温度: 930 °C\n     - C_target: 0.75 wt.%\n     - 有效硬化层深度: 0.7 mm\n   - **难度**: 多轮递进\n   - **备注**: 完全不同的零件和参数，以第二轮全新参数为准"
+      }
+    ],
+    "expected_params": {
+      "钢种": "SCM420",
+      "温度": "930 °C",
+      "C_target": "0.75 wt.%",
+      "有效硬化层深度": "0.7 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "完全不同的零件和参数，以第二轮全新参数为准",
+    "id": 128,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "多轮确认 + 模糊单位修正",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳，表面碳浓度0.8%，深度500"
+      },
+      {
+        "turn": 2,
+        "text": "500是微米"
+      },
+      {
+        "turn": 3,
+        "text": "不对，500微米太浅了，是0.5mm\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 950 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n   - **难度**: 多轮递进\n   - **备注**: 首轮深度缺单位，次轮澄清为μm，第三轮自我修正为mm"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "950 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm"
+    },
+    "difficulty": "多轮递进",
+    "note": "首轮深度缺单位，次轮澄清为μm，第三轮自我修正为mm",
+    "id": 129,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "parameter_extraction",
+    "title": "长链条多轮反复（6轮）",
+    "inputs": [
+      {
+        "turn": 1,
+        "text": "20CrMnTi在950°C渗碳到表面碳浓度0.8%"
+      },
+      {
+        "turn": 2,
+        "text": "有效硬化层深度0.5mm"
+      },
+      {
+        "turn": 3,
+        "text": "乙炔流量4L/h"
+      },
+      {
+        "turn": 4,
+        "text": "最大脉冲数40"
+      },
+      {
+        "turn": 5,
+        "text": "温度降到930"
+      },
+      {
+        "turn": 6,
+        "text": "乙炔流量改成5\n   - **标准参数集**：\n     - 钢种: 20CrMnTi\n     - 温度: 930 °C\n     - C_target: 0.8 wt.%\n     - 有效硬化层深度: 0.5 mm\n     - 乙炔流量: 5 L/h\n     - 最大脉冲数: 40\n   - **难度**: 多轮递进\n   - **备注**: 六轮长链条，包含参数添加和修改，需跨轮跟踪所有变更"
+      }
+    ],
+    "expected_params": {
+      "钢种": "20CrMnTi",
+      "温度": "930 °C",
+      "C_target": "0.8 wt.%",
+      "有效硬化层深度": "0.5 mm",
+      "乙炔流量": "5 L/h",
+      "最大脉冲数": "40"
+    },
+    "difficulty": "多轮递进",
+    "note": "六轮长链条，包含参数添加和修改，需跨轮跟踪所有变更",
+    "id": 130,
+    "source": "3_多轮递进表述.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "热处理的定义",
+    "question": "热处理的主要目的是通过加热和冷却过程改变材料的什么？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "颜色和形状"
+      },
+      {
+        "label": "B",
+        "text": "内部组织和性能"
+      },
+      {
+        "label": "C",
+        "text": "化学成分"
+      },
+      {
+        "label": "D",
+        "text": "表面粗糙度"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 131,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "热处理的主要应用领域",
+    "question": "以下哪个行业不属于热处理的主要应用领域？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "机械制造"
+      },
+      {
+        "label": "B",
+        "text": "医药化学"
+      },
+      {
+        "label": "C",
+        "text": "汽车制造"
+      },
+      {
+        "label": "D",
+        "text": "航空航天"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 132,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "热处理的目的",
+    "question": "热处理的主要目的是为了提高金属材料的哪种性能？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "导电性"
+      },
+      {
+        "label": "B",
+        "text": "力学性能"
+      },
+      {
+        "label": "C",
+        "text": "导热性"
+      },
+      {
+        "label": "D",
+        "text": "抗腐蚀性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 133,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "热处理的工艺特点",
+    "question": "热处理主要通过材料在固态范围内的加热、保温和冷却过程来达到什么目的？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "改变材料的密度"
+      },
+      {
+        "label": "B",
+        "text": "改变材料的内部组织"
+      },
+      {
+        "label": "C",
+        "text": "增加材料的体积"
+      },
+      {
+        "label": "D",
+        "text": "改变材料的颜色"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 134,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "热处理的具体作用",
+    "question": "钢材经过热处理后，其性能提升的主要体现在：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高抗氧化性"
+      },
+      {
+        "label": "B",
+        "text": "提高透明度"
+      },
+      {
+        "label": "C",
+        "text": "提高硬度、强度和韧性"
+      },
+      {
+        "label": "D",
+        "text": "提高弹性模量"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 135,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "退火工艺的定义",
+    "question": "退火的主要目的是通过缓慢冷却来达到什么效果？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高材料的导电性"
+      },
+      {
+        "label": "B",
+        "text": "提高材料的硬度"
+      },
+      {
+        "label": "C",
+        "text": "降低材料的硬度并消除内应力"
+      },
+      {
+        "label": "D",
+        "text": "提高材料的抗腐蚀性"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 136,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "正火的冷却方式",
+    "question": "正火的冷却方式一般是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "炉冷"
+      },
+      {
+        "label": "B",
+        "text": "空冷"
+      },
+      {
+        "label": "C",
+        "text": "油冷"
+      },
+      {
+        "label": "D",
+        "text": "水冷"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 137,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "淬火的主要目的",
+    "question": "淬火的主要目的是为了使钢材获得哪种组织？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "珠光体"
+      },
+      {
+        "label": "B",
+        "text": "铁素体"
+      },
+      {
+        "label": "C",
+        "text": "奥氏体"
+      },
+      {
+        "label": "D",
+        "text": "马氏体"
+      }
+    ],
+    "rightanswer": "D",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 138,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "回火的效果",
+    "question": "回火的主要作用是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高钢材的硬度"
+      },
+      {
+        "label": "B",
+        "text": "消除淬火后的内应力并调整硬度和韧性"
+      },
+      {
+        "label": "C",
+        "text": "改善钢材的导电性"
+      },
+      {
+        "label": "D",
+        "text": "增加材料的导热性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 139,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "正火与退火的区别",
+    "question": "退火和正火的主要区别在于：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "保温时间不同"
+      },
+      {
+        "label": "B",
+        "text": "加热温度不同"
+      },
+      {
+        "label": "C",
+        "text": "冷却方式不同"
+      },
+      {
+        "label": "D",
+        "text": "材料成分不同"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 140,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "球化退火的应用",
+    "question": "球化退火主要用于哪种类型的钢材？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "低碳钢"
+      },
+      {
+        "label": "B",
+        "text": "中碳钢"
+      },
+      {
+        "label": "C",
+        "text": "过共析钢"
+      },
+      {
+        "label": "D",
+        "text": "不锈钢"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 141,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "淬火介质的选择",
+    "question": "下列哪种介质最适合用来淬火获得高硬度的马氏体组织？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "空气"
+      },
+      {
+        "label": "B",
+        "text": "盐水"
+      },
+      {
+        "label": "C",
+        "text": "油"
+      },
+      {
+        "label": "D",
+        "text": "氮气"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 142,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "回火温度与产物",
+    "question": "高温回火后主要形成哪种组织？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "马氏体"
+      },
+      {
+        "label": "B",
+        "text": "回火马氏体"
+      },
+      {
+        "label": "C",
+        "text": "回火屈氏体"
+      },
+      {
+        "label": "D",
+        "text": "回火索氏体"
+      }
+    ],
+    "rightanswer": "D",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 143,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "正火的主要效果",
+    "question": "正火的主要作用是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加硬度并细化晶粒"
+      },
+      {
+        "label": "B",
+        "text": "提高导电性"
+      },
+      {
+        "label": "C",
+        "text": "增强塑性"
+      },
+      {
+        "label": "D",
+        "text": "消除材料的表面缺陷"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 144,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "低温回火的应用",
+    "question": "低温回火通常用于：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "调整高碳钢的硬度"
+      },
+      {
+        "label": "B",
+        "text": "增加奥氏体的稳定性"
+      },
+      {
+        "label": "C",
+        "text": "降低淬火钢的脆性并保持高硬度"
+      },
+      {
+        "label": "D",
+        "text": "提高材料的抗腐蚀性"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 145,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "奥氏体的晶体结构",
+    "question": "奥氏体的晶体结构是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "体心立方（BCC）"
+      },
+      {
+        "label": "B",
+        "text": "面心立方（FCC）"
+      },
+      {
+        "label": "C",
+        "text": "六方密排（HCP）"
+      },
+      {
+        "label": "D",
+        "text": "单斜晶系"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 146,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "珠光体的组成",
+    "question": "珠光体主要由哪两种组织组成？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "奥氏体和马氏体"
+      },
+      {
+        "label": "B",
+        "text": "铁素体和渗碳体"
+      },
+      {
+        "label": "C",
+        "text": "马氏体和残余奥氏体"
+      },
+      {
+        "label": "D",
+        "text": "铁素体和奥氏体"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 147,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "马氏体的形成条件",
+    "question": "马氏体主要通过以下哪种方式获得？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "缓慢冷却"
+      },
+      {
+        "label": "B",
+        "text": "快速冷却"
+      },
+      {
+        "label": "C",
+        "text": "等温保持"
+      },
+      {
+        "label": "D",
+        "text": "高温保温"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 148,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "奥氏体转变为马氏体的过程",
+    "question": "奥氏体在快速冷却过程中转变为马氏体的过程被称为：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "扩散转变"
+      },
+      {
+        "label": "B",
+        "text": "无扩散转变"
+      },
+      {
+        "label": "C",
+        "text": "珠光体转变"
+      },
+      {
+        "label": "D",
+        "text": "变形转变"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 149,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "珠光体的结构特点",
+    "question": "珠光体的结构呈现为：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "细长针状结构"
+      },
+      {
+        "label": "B",
+        "text": "层状结构"
+      },
+      {
+        "label": "C",
+        "text": "点状分布"
+      },
+      {
+        "label": "D",
+        "text": "网状结构"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 150,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "奥氏体的稳定温度区间",
+    "question": "在钢的热处理中，奥氏体通常稳定存在的温度范围是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "室温至727°C"
+      },
+      {
+        "label": "B",
+        "text": "727°C至911°C"
+      },
+      {
+        "label": "C",
+        "text": "911°C至1394°C"
+      },
+      {
+        "label": "D",
+        "text": "1394°C至1538°C"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 151,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "马氏体的硬度",
+    "question": "马氏体相对于其他组织具有的特性是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "高塑性和低硬度"
+      },
+      {
+        "label": "B",
+        "text": "低强度和高延展性"
+      },
+      {
+        "label": "C",
+        "text": "高硬度和脆性"
+      },
+      {
+        "label": "D",
+        "text": "高韧性和低硬度"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 152,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "奥氏体转变为珠光体的冷却速率",
+    "question": "奥氏体在缓慢冷却过程中主要转变为：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "马氏体"
+      },
+      {
+        "label": "B",
+        "text": "珠光体"
+      },
+      {
+        "label": "C",
+        "text": "残余奥氏体"
+      },
+      {
+        "label": "D",
+        "text": "渗碳体"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 153,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "马氏体的晶体结构",
+    "question": "马氏体的晶体结构是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "面心立方（FCC）"
+      },
+      {
+        "label": "B",
+        "text": "体心立方（BCC）"
+      },
+      {
+        "label": "C",
+        "text": "体心四方（BCT）"
+      },
+      {
+        "label": "D",
+        "text": "六方密排（HCP）"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 154,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "马氏体转变的影响因素",
+    "question": "马氏体转变的主要影响因素是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "冷却速度"
+      },
+      {
+        "label": "B",
+        "text": "加热时间"
+      },
+      {
+        "label": "C",
+        "text": "奥氏体的碳含量"
+      },
+      {
+        "label": "D",
+        "text": "炉内气氛"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 155,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "热处理对硬度的影响",
+    "question": "淬火后的钢材通常表现出哪种性能变化？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "强度降低"
+      },
+      {
+        "label": "B",
+        "text": "韧性提高"
+      },
+      {
+        "label": "C",
+        "text": "硬度增加"
+      },
+      {
+        "label": "D",
+        "text": "延展性增加"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 156,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "回火对钢材性能的作用",
+    "question": "钢材在淬火后进行回火处理的主要目的是为了：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加强度"
+      },
+      {
+        "label": "B",
+        "text": "提高韧性并降低脆性"
+      },
+      {
+        "label": "C",
+        "text": "降低硬度"
+      },
+      {
+        "label": "D",
+        "text": "增加延展性和导电性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 157,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "正火对力学性能的影响",
+    "question": "正火处理后，钢材的力学性能一般表现为：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加硬度和强度"
+      },
+      {
+        "label": "B",
+        "text": "降低硬度但提高韧性"
+      },
+      {
+        "label": "C",
+        "text": "硬度和强度降低"
+      },
+      {
+        "label": "D",
+        "text": "韧性和延展性降低"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 158,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "退火对材料性能的效果",
+    "question": "退火处理后的钢材通常表现为：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "硬度和强度增加"
+      },
+      {
+        "label": "B",
+        "text": "韧性降低"
+      },
+      {
+        "label": "C",
+        "text": "增加塑性并降低硬度"
+      },
+      {
+        "label": "D",
+        "text": "导电性增强"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 159,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "高碳钢的淬火效果",
+    "question": "高碳钢经过淬火后，其硬度和强度通常会：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "降低"
+      },
+      {
+        "label": "B",
+        "text": "提高"
+      },
+      {
+        "label": "C",
+        "text": "不变"
+      },
+      {
+        "label": "D",
+        "text": "先降低后提高"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 160,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "马氏体对强度的贡献",
+    "question": "淬火形成的马氏体组织对钢材性能的主要贡献是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加导热性"
+      },
+      {
+        "label": "B",
+        "text": "提高韧性"
+      },
+      {
+        "label": "C",
+        "text": "提高硬度和强度"
+      },
+      {
+        "label": "D",
+        "text": "增加塑性"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 161,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "低温回火对硬度的影响",
+    "question": "低温回火后的钢材硬度通常会：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "明显下降"
+      },
+      {
+        "label": "B",
+        "text": "保持高硬度"
+      },
+      {
+        "label": "C",
+        "text": "显著提高"
+      },
+      {
+        "label": "D",
+        "text": "保持不变"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 162,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "高温回火对韧性的影响",
+    "question": "高温回火的主要目的是为了：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加硬度"
+      },
+      {
+        "label": "B",
+        "text": "提高强度"
+      },
+      {
+        "label": "C",
+        "text": "提高韧性并降低脆性"
+      },
+      {
+        "label": "D",
+        "text": "提高导电性"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 163,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "珠光体对韧性的影响",
+    "question": "珠光体组织对钢材的韧性影响如何？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高硬度但降低韧性"
+      },
+      {
+        "label": "B",
+        "text": "提高强度和韧性"
+      },
+      {
+        "label": "C",
+        "text": "降低硬度但提高韧性"
+      },
+      {
+        "label": "D",
+        "text": "提高延展性"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 164,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "固溶处理对合金的作用",
+    "question": "固溶处理后的合金通常表现为：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "硬度降低但延展性提高"
+      },
+      {
+        "label": "B",
+        "text": "强度和韧性同时增加"
+      },
+      {
+        "label": "C",
+        "text": "硬度和强度显著提高"
+      },
+      {
+        "label": "D",
+        "text": "韧性和塑性降低"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 165,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "加热温度的选择",
+    "question": "在淬火过程中，加热温度一般应达到：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "A1点以上"
+      },
+      {
+        "label": "B",
+        "text": "A3点以下"
+      },
+      {
+        "label": "C",
+        "text": "Ms点以下"
+      },
+      {
+        "label": "D",
+        "text": "A1点以下"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 166,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "保温时间的影响",
+    "question": "保温时间不足可能导致的主要问题是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "硬度降低"
+      },
+      {
+        "label": "B",
+        "text": "奥氏体未完全转变"
+      },
+      {
+        "label": "C",
+        "text": "马氏体脆性增加"
+      },
+      {
+        "label": "D",
+        "text": "表面脱碳"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 167,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "冷却速度的影响",
+    "question": "在淬火过程中，冷却速度过慢会导致材料中出现：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "马氏体"
+      },
+      {
+        "label": "B",
+        "text": "贝氏体"
+      },
+      {
+        "label": "C",
+        "text": "珠光体"
+      },
+      {
+        "label": "D",
+        "text": "铁素体"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 168,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "正火工艺的加热温度",
+    "question": "正火工艺通常将钢材加热到：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "Ac1点以上20-30°C"
+      },
+      {
+        "label": "B",
+        "text": "Ac3点以上30-50°C"
+      },
+      {
+        "label": "C",
+        "text": "Ms点以下10-20°C"
+      },
+      {
+        "label": "D",
+        "text": "Ac1点以下10-20°C"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 169,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "快速冷却的效果",
+    "question": "快速冷却最有可能形成哪种组织？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "铁素体"
+      },
+      {
+        "label": "B",
+        "text": "珠光体"
+      },
+      {
+        "label": "C",
+        "text": "马氏体"
+      },
+      {
+        "label": "D",
+        "text": "渗碳体"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 170,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "退火的保温时间",
+    "question": "退火工艺的保温时间主要取决于：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "冷却速度"
+      },
+      {
+        "label": "B",
+        "text": "工件材料和厚度"
+      },
+      {
+        "label": "C",
+        "text": "加热温度"
+      },
+      {
+        "label": "D",
+        "text": "淬火介质的种类"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 171,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "冷却速度对淬透性的影响",
+    "question": "淬透性较差的钢材在冷却时最容易形成哪种组织？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "马氏体"
+      },
+      {
+        "label": "B",
+        "text": "贝氏体"
+      },
+      {
+        "label": "C",
+        "text": "珠光体"
+      },
+      {
+        "label": "D",
+        "text": "奥氏体"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 172,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "加热温度过高的影响",
+    "question": "钢材加热温度过高可能会导致：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "马氏体析出"
+      },
+      {
+        "label": "B",
+        "text": "晶粒粗大"
+      },
+      {
+        "label": "C",
+        "text": "贝氏体转变"
+      },
+      {
+        "label": "D",
+        "text": "回火马氏体形成"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 173,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "冷却速度与硬度的关系",
+    "question": "冷却速度越快，通常会导致钢材的：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "硬度提高，韧性降低"
+      },
+      {
+        "label": "B",
+        "text": "硬度降低，延展性提高"
+      },
+      {
+        "label": "C",
+        "text": "韧性和延展性同时提高"
+      },
+      {
+        "label": "D",
+        "text": "强度和韧性同时降低"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 174,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "保温时间对组织转变的影响",
+    "question": "保温时间不足时，淬火后的钢材容易形成：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "全马氏体组织"
+      },
+      {
+        "label": "B",
+        "text": "残余奥氏体和珠光体混合组织"
+      },
+      {
+        "label": "C",
+        "text": "细晶珠光体"
+      },
+      {
+        "label": "D",
+        "text": "高温贝氏体"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 175,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "加热温度对晶粒的影响",
+    "question": "如果钢材加热温度过高，最有可能的结果是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "晶粒细化"
+      },
+      {
+        "label": "B",
+        "text": "晶粒粗大"
+      },
+      {
+        "label": "C",
+        "text": "表面硬化"
+      },
+      {
+        "label": "D",
+        "text": "硬度降低"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 176,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "快速冷却的缺陷",
+    "question": "快速冷却的主要缺陷是容易导致：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "硬度不足"
+      },
+      {
+        "label": "B",
+        "text": "残余应力和淬火裂纹"
+      },
+      {
+        "label": "C",
+        "text": "表面脱碳"
+      },
+      {
+        "label": "D",
+        "text": "加工性差"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 177,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "保温时间过长的结果",
+    "question": "保温时间过长可能会导致钢材出现：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "软化"
+      },
+      {
+        "label": "B",
+        "text": "组织粗大"
+      },
+      {
+        "label": "C",
+        "text": "硬度升高"
+      },
+      {
+        "label": "D",
+        "text": "延展性降低"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 178,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "冷却速度对回火效果的影响",
+    "question": "在回火工艺中，冷却速度较慢的主要作用是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加硬度"
+      },
+      {
+        "label": "B",
+        "text": "降低硬度并提高韧性"
+      },
+      {
+        "label": "C",
+        "text": "提高残余应力"
+      },
+      {
+        "label": "D",
+        "text": "细化晶粒"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 179,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "加热速度的选择",
+    "question": "在淬火加热过程中，过快的加热速度可能会导致：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "硬度增加"
+      },
+      {
+        "label": "B",
+        "text": "表面脱碳"
+      },
+      {
+        "label": "C",
+        "text": "淬火裂纹"
+      },
+      {
+        "label": "D",
+        "text": "马氏体组织减弱"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 180,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "优化低碳钢的韧性",
+    "question": "对于需要提高韧性的低碳钢零件，最合适的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "淬火"
+      },
+      {
+        "label": "B",
+        "text": "退火"
+      },
+      {
+        "label": "C",
+        "text": "正火"
+      },
+      {
+        "label": "D",
+        "text": "高温回火"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 181,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "高强度要求的齿轮热处理",
+    "question": "对于需要高强度和高耐磨性的汽车齿轮，最优的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "球化退火"
+      },
+      {
+        "label": "B",
+        "text": "渗碳淬火+低温回火"
+      },
+      {
+        "label": "C",
+        "text": "等温退火"
+      },
+      {
+        "label": "D",
+        "text": "高频感应加热"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 182,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "耐腐蚀性能的优化",
+    "question": "对于不锈钢零件，想要提高耐腐蚀性能，最有效的热处理方法是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "低温回火"
+      },
+      {
+        "label": "B",
+        "text": "固溶处理+时效处理"
+      },
+      {
+        "label": "C",
+        "text": "淬火"
+      },
+      {
+        "label": "D",
+        "text": "正火"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 183,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "大型零件的应力消除",
+    "question": "大型钢结构件在焊接后，为了消除内应力和提高尺寸稳定性，最佳的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "退火"
+      },
+      {
+        "label": "B",
+        "text": "去应力退火"
+      },
+      {
+        "label": "C",
+        "text": "淬火+回火"
+      },
+      {
+        "label": "D",
+        "text": "渗氮"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 184,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "提高高碳钢的切削加工性",
+    "question": "为了提高高碳钢的切削加工性能，最佳的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "低温回火"
+      },
+      {
+        "label": "B",
+        "text": "球化退火"
+      },
+      {
+        "label": "C",
+        "text": "高温回火"
+      },
+      {
+        "label": "D",
+        "text": "淬火"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 185,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "高温合金的持久性能",
+    "question": "对于高温合金零件，如果需要提高其持久性能和抗蠕变性能，最优的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "等温淬火"
+      },
+      {
+        "label": "B",
+        "text": "固溶处理+时效处理"
+      },
+      {
+        "label": "C",
+        "text": "渗碳"
+      },
+      {
+        "label": "D",
+        "text": "低温回火"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 186,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "低合金钢的耐磨性优化",
+    "question": "如果想要提高低合金钢零件的表面耐磨性，最佳的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "渗碳"
+      },
+      {
+        "label": "B",
+        "text": "高频感应加热"
+      },
+      {
+        "label": "C",
+        "text": "球化退火"
+      },
+      {
+        "label": "D",
+        "text": "高温回火"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 187,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "淬火裂纹的减少",
+    "question": "为了减少淬火裂纹的出现，可以通过以下哪种方式优化工艺？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加加热速度"
+      },
+      {
+        "label": "B",
+        "text": "降低淬火加热温度并适当延长保温时间"
+      },
+      {
+        "label": "C",
+        "text": "缩短回火时间"
+      },
+      {
+        "label": "D",
+        "text": "提高冷却速度"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 188,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "改善大件的淬透性",
+    "question": "为了提高大件的淬透性，最佳的措施是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "使用低碳钢材料"
+      },
+      {
+        "label": "B",
+        "text": "采用等温淬火工艺"
+      },
+      {
+        "label": "C",
+        "text": "增加合金元素并使用水淬"
+      },
+      {
+        "label": "D",
+        "text": "增加加热温度"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 189,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "优化回火脆性",
+    "question": "为了避免回火脆性，可以通过以下哪种方式优化工艺？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "快速加热和快速冷却"
+      },
+      {
+        "label": "B",
+        "text": "延长回火时间"
+      },
+      {
+        "label": "C",
+        "text": "降低回火温度"
+      },
+      {
+        "label": "D",
+        "text": "回火后缓慢冷却"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 190,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "低碳钢的常见热处理工艺",
+    "question": "对于低碳钢，常用的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "淬火"
+      },
+      {
+        "label": "B",
+        "text": "正火"
+      },
+      {
+        "label": "C",
+        "text": "高温回火"
+      },
+      {
+        "label": "D",
+        "text": "渗碳"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 191,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "高碳钢的硬度提升",
+    "question": "要提高高碳钢的硬度，通常采用的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "渗氮"
+      },
+      {
+        "label": "B",
+        "text": "等温退火"
+      },
+      {
+        "label": "C",
+        "text": "淬火+低温回火"
+      },
+      {
+        "label": "D",
+        "text": "去应力退火"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 192,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "中碳钢的调质处理",
+    "question": "中碳钢通常采用哪种热处理工艺来提高强度和韧性？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "固溶处理"
+      },
+      {
+        "label": "B",
+        "text": "淬火+高温回火（调质处理）"
+      },
+      {
+        "label": "C",
+        "text": "球化退火"
+      },
+      {
+        "label": "D",
+        "text": "渗碳淬火"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 193,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "高温合金的固溶处理",
+    "question": "高温合金固溶处理的主要目的是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高导热性"
+      },
+      {
+        "label": "B",
+        "text": "增强高温强度和抗蠕变性能"
+      },
+      {
+        "label": "C",
+        "text": "提高塑性"
+      },
+      {
+        "label": "D",
+        "text": "降低硬度"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 194,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "不锈钢的热处理",
+    "question": "对于奥氏体不锈钢，最常用的热处理工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "淬火"
+      },
+      {
+        "label": "B",
+        "text": "固溶处理"
+      },
+      {
+        "label": "C",
+        "text": "正火"
+      },
+      {
+        "label": "D",
+        "text": "高温回火"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 195,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "合金结构钢的渗碳处理",
+    "question": "合金结构钢常采用渗碳处理的目的是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加强度"
+      },
+      {
+        "label": "B",
+        "text": "提高表面硬度和耐磨性"
+      },
+      {
+        "label": "C",
+        "text": "提高延展性"
+      },
+      {
+        "label": "D",
+        "text": "降低脆性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 196,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "轴承钢的球化退火",
+    "question": "轴承钢常进行球化退火的主要目的是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高硬度"
+      },
+      {
+        "label": "B",
+        "text": "降低硬度并提高切削性能"
+      },
+      {
+        "label": "C",
+        "text": "增加延展性"
+      },
+      {
+        "label": "D",
+        "text": "提高耐腐蚀性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 197,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "中合金钢的调质处理",
+    "question": "中合金钢在调质处理后，其性能表现为：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "高硬度和低韧性"
+      },
+      {
+        "label": "B",
+        "text": "高强度和高韧性"
+      },
+      {
+        "label": "C",
+        "text": "高塑性和低强度"
+      },
+      {
+        "label": "D",
+        "text": "高硬度和高延展性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 198,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "弹簧钢的热处理",
+    "question": "弹簧钢在热处理中常采用的工艺是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "淬火+中温回火"
+      },
+      {
+        "label": "B",
+        "text": "退火"
+      },
+      {
+        "label": "C",
+        "text": "正火"
+      },
+      {
+        "label": "D",
+        "text": "去应力退火"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 199,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "高速钢的硬度提升",
+    "question": "高速钢在硬度提升过程中，最常用的热处理方法是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "固溶处理"
+      },
+      {
+        "label": "B",
+        "text": "渗氮"
+      },
+      {
+        "label": "C",
+        "text": "淬火+低温回火"
+      },
+      {
+        "label": "D",
+        "text": "球化退火"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 200,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "渗碳处理的主要目的",
+    "question": "渗碳处理的主要目的是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高材料的塑性"
+      },
+      {
+        "label": "B",
+        "text": "提高材料的表面硬度和耐磨性"
+      },
+      {
+        "label": "C",
+        "text": "降低材料的强度"
+      },
+      {
+        "label": "D",
+        "text": "提高材料的延展性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 201,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "渗碳的适用材料",
+    "question": "渗碳处理最常用于以下哪种类型的材料？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "高碳钢"
+      },
+      {
+        "label": "B",
+        "text": "低碳钢和低合金钢"
+      },
+      {
+        "label": "C",
+        "text": "不锈钢"
+      },
+      {
+        "label": "D",
+        "text": "铝合金"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 202,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "渗氮的应用场景",
+    "question": "渗氮工艺最适合用于以下哪类零件的表面硬化？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "切削工具"
+      },
+      {
+        "label": "B",
+        "text": "塑料模具"
+      },
+      {
+        "label": "C",
+        "text": "高温耐磨零件"
+      },
+      {
+        "label": "D",
+        "text": "船用钢材"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 203,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "碳氮共渗的优点",
+    "question": "碳氮共渗相对于单独的渗碳或渗氮，其主要优点是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高硬度，但降低韧性"
+      },
+      {
+        "label": "B",
+        "text": "硬化层较浅，但耐磨性强"
+      },
+      {
+        "label": "C",
+        "text": "表面硬度和耐腐蚀性同时提高"
+      },
+      {
+        "label": "D",
+        "text": "提高塑性"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 204,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "渗氮的工艺特点",
+    "question": "渗氮的典型工艺温度范围是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "150-300°C"
+      },
+      {
+        "label": "B",
+        "text": "400-550°C"
+      },
+      {
+        "label": "C",
+        "text": "800-950°C"
+      },
+      {
+        "label": "D",
+        "text": "1000-1200°C"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 205,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "碳氮共渗的适用材料",
+    "question": "碳氮共渗最适用于哪类钢材？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "低碳钢和低合金钢"
+      },
+      {
+        "label": "B",
+        "text": "高碳钢"
+      },
+      {
+        "label": "C",
+        "text": "不锈钢"
+      },
+      {
+        "label": "D",
+        "text": "铸铁"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 206,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "渗碳的典型应用",
+    "question": "渗碳处理最常用于以下哪类零件？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "精密仪器零件"
+      },
+      {
+        "label": "B",
+        "text": "高温合金部件"
+      },
+      {
+        "label": "C",
+        "text": "齿轮、轴承和凸轮"
+      },
+      {
+        "label": "D",
+        "text": "电器外壳"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 207,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "渗氮的硬化层特性",
+    "question": "渗氮后材料表面的硬化层特征是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "硬化层深且韧性高"
+      },
+      {
+        "label": "B",
+        "text": "硬化层浅但硬度极高"
+      },
+      {
+        "label": "C",
+        "text": "硬化层深且塑性强"
+      },
+      {
+        "label": "D",
+        "text": "硬化层浅且导电性好"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 208,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "碳氮共渗的适用场景",
+    "question": "碳氮共渗通常用于哪些零件的表面硬化？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "高温涡轮叶片"
+      },
+      {
+        "label": "B",
+        "text": "大型机械铸件"
+      },
+      {
+        "label": "C",
+        "text": "汽车变速箱齿轮和轴"
+      },
+      {
+        "label": "D",
+        "text": "锻造模具"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 209,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "渗碳与渗氮的区别",
+    "question": "渗碳和渗氮的主要区别是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "渗碳改变表面化学成分，渗氮不改变"
+      },
+      {
+        "label": "B",
+        "text": "渗碳在高温下进行，渗氮在较低温度下进行"
+      },
+      {
+        "label": "C",
+        "text": "渗碳适用于高碳钢，渗氮适用于低碳钢"
+      },
+      {
+        "label": "D",
+        "text": "渗碳适合小零件，渗氮适合大零件"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 210,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "激光表面淬火的效果",
+    "question": "激光表面淬火的主要效果是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高材料的塑性"
+      },
+      {
+        "label": "B",
+        "text": "增加材料表面的硬度和耐磨性"
+      },
+      {
+        "label": "C",
+        "text": "降低材料的导热性"
+      },
+      {
+        "label": "D",
+        "text": "提高材料的延展性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 211,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "激光合金化的原理",
+    "question": "激光合金化的主要原理是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "通过热扩散使合金元素渗入表层"
+      },
+      {
+        "label": "B",
+        "text": "通过化学反应生成保护层"
+      },
+      {
+        "label": "C",
+        "text": "通过冷却速度控制表面硬化"
+      },
+      {
+        "label": "D",
+        "text": "通过机械压力形成合金层"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 212,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "激光表面淬火的热影响区",
+    "question": "激光表面淬火相对于传统表面淬火，其热影响区通常是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "更大"
+      },
+      {
+        "label": "B",
+        "text": "更小"
+      },
+      {
+        "label": "C",
+        "text": "相同"
+      },
+      {
+        "label": "D",
+        "text": "难以控制"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 213,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "激光合金化的适用材料",
+    "question": "激光合金化最常用于提高以下哪类材料的表面性能？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "铝合金"
+      },
+      {
+        "label": "B",
+        "text": "铜合金"
+      },
+      {
+        "label": "C",
+        "text": "钢和钛合金"
+      },
+      {
+        "label": "D",
+        "text": "塑料"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 214,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "激光表面淬火的应用领域",
+    "question": "激光表面淬火最常用于哪类零件的表面强化？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "塑料制品"
+      },
+      {
+        "label": "B",
+        "text": "需要高硬度和耐磨性的机械零件，如轴承、齿轮"
+      },
+      {
+        "label": "C",
+        "text": "电器外壳"
+      },
+      {
+        "label": "D",
+        "text": "精密仪器"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 215,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "设备的预防性维护",
+    "question": "热处理设备预防性维护的主要目的是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加设备的负荷"
+      },
+      {
+        "label": "B",
+        "text": "提高设备的利用率，减少意外停机"
+      },
+      {
+        "label": "C",
+        "text": "降低维护成本"
+      },
+      {
+        "label": "D",
+        "text": "提高工人的劳动强度"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 216,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "设备润滑的重要性",
+    "question": "在热处理设备的维护中，设备润滑的主要作用是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高设备运行速度"
+      },
+      {
+        "label": "B",
+        "text": "减少设备摩擦和磨损，延长使用寿命"
+      },
+      {
+        "label": "C",
+        "text": "增加设备的负荷能力"
+      },
+      {
+        "label": "D",
+        "text": "改善设备的外观"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 217,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "温控系统的故障排查",
+    "question": "当热处理设备的温控系统出现故障时，最先应该检查的是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "控制柜的电源连接"
+      },
+      {
+        "label": "B",
+        "text": "设备的冷却系统"
+      },
+      {
+        "label": "C",
+        "text": "设备的润滑情况"
+      },
+      {
+        "label": "D",
+        "text": "工人的操作流程"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 218,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "热处理炉的定期校准",
+    "question": "热处理炉的定期校准主要是为了：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高生产效率"
+      },
+      {
+        "label": "B",
+        "text": "确保炉温的准确性和工艺的稳定性"
+      },
+      {
+        "label": "C",
+        "text": "增加工人的工作量"
+      },
+      {
+        "label": "D",
+        "text": "提高炉体的使用寿命"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 219,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "冷却系统的维护",
+    "question": "热处理设备冷却系统的维护重点是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "清理冷却水中的杂质，防止堵塞"
+      },
+      {
+        "label": "B",
+        "text": "提高冷却水的流速"
+      },
+      {
+        "label": "C",
+        "text": "增加冷却时间"
+      },
+      {
+        "label": "D",
+        "text": "降低冷却介质的温度"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 220,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "设备的电气故障排查",
+    "question": "设备在运行中突然断电，最可能的原因是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "冷却系统堵塞"
+      },
+      {
+        "label": "B",
+        "text": "电路过载或短路"
+      },
+      {
+        "label": "C",
+        "text": "润滑不充分"
+      },
+      {
+        "label": "D",
+        "text": "工件过重"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 221,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "炉体保温材料的检查",
+    "question": "炉体保温材料的日常检查重点是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "材料的导电性"
+      },
+      {
+        "label": "B",
+        "text": "是否存在裂缝、脱落或老化"
+      },
+      {
+        "label": "C",
+        "text": "材料的颜色"
+      },
+      {
+        "label": "D",
+        "text": "保温材料的硬度"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 222,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "设备的紧急停机措施",
+    "question": "当热处理设备发生严重故障时，应首先采取的措施是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "继续运行，直到完成当前工序"
+      },
+      {
+        "label": "B",
+        "text": "立即按下紧急停机按钮，断开电源"
+      },
+      {
+        "label": "C",
+        "text": "等待上级指示"
+      },
+      {
+        "label": "D",
+        "text": "增加冷却介质"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 223,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "传动系统的维护",
+    "question": "热处理设备的传动系统应如何进行日常维护？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "定期润滑，检查皮带或链条的张力"
+      },
+      {
+        "label": "B",
+        "text": "增加负荷运行"
+      },
+      {
+        "label": "C",
+        "text": "降低运行速度"
+      },
+      {
+        "label": "D",
+        "text": "仅在故障时维修"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 224,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "加热元件的定期更换",
+    "question": "加热元件需要定期更换的原因是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高生产效率"
+      },
+      {
+        "label": "B",
+        "text": "防止加热不均匀或加热不足"
+      },
+      {
+        "label": "C",
+        "text": "降低设备的运行温度"
+      },
+      {
+        "label": "D",
+        "text": "提高设备的外观"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 225,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "晶体结构对材料性能的影响",
+    "question": "钢在奥氏体状态（面心立方结构）下的特点是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "高塑性和高韧性，但较低的硬度和强度"
+      },
+      {
+        "label": "B",
+        "text": "高硬度和高强度，但低延展性"
+      },
+      {
+        "label": "C",
+        "text": "易于发生脆性断裂"
+      },
+      {
+        "label": "D",
+        "text": "导电性能显著提升"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 226,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "不同位错对材料变形的影响",
+    "question": "在金属材料中，螺位错和刃位错对材料变形的影响分别是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "螺位错促进塑性变形，刃位错限制塑性变形"
+      },
+      {
+        "label": "B",
+        "text": "刃位错促进塑性变形，螺位错引发脆性断裂"
+      },
+      {
+        "label": "C",
+        "text": "螺位错和刃位错均通过滑移促进塑性变形"
+      },
+      {
+        "label": "D",
+        "text": "螺位错促进硬度提升，刃位错降低强度"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 227,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "晶粒细化对强度的影响",
+    "question": "晶粒细化提高金属强度的原理主要是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加晶界数量，阻碍位错的运动"
+      },
+      {
+        "label": "B",
+        "text": "通过减少晶界面积，增加塑性变形能力"
+      },
+      {
+        "label": "C",
+        "text": "增加位错密度，从而提高导热性"
+      },
+      {
+        "label": "D",
+        "text": "降低材料的韧性和延展性"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 228,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "亚晶界在金属中的作用",
+    "question": "亚晶界在金属材料中的主要作用是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高材料的电导率"
+      },
+      {
+        "label": "B",
+        "text": "提供位错的攀移通道，提高材料的高温性能"
+      },
+      {
+        "label": "C",
+        "text": "促进裂纹的扩展"
+      },
+      {
+        "label": "D",
+        "text": "降低金属的硬度"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 229,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "析出强化的过程控制",
+    "question": "在析出强化过程中，析出相的尺寸、形状和分布对材料性能的影响是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "颗粒越大，强化效果越好"
+      },
+      {
+        "label": "B",
+        "text": "颗粒分布越均匀，材料的强度和韧性越高"
+      },
+      {
+        "label": "C",
+        "text": "颗粒尺寸不影响材料性能"
+      },
+      {
+        "label": "D",
+        "text": "颗粒越小，材料的塑性越低"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 230,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "晶体结构的转变对性能的影响",
+    "question": "在高温下，铁的晶体结构由体心立方（BCC）转变为面心立方（FCC），这种转变对钢的性能影响是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "降低塑性和延展性"
+      },
+      {
+        "label": "B",
+        "text": "提高钢的硬度"
+      },
+      {
+        "label": "C",
+        "text": "提高钢的塑性和延展性"
+      },
+      {
+        "label": "D",
+        "text": "增加钢的脆性"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 231,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "位错交滑移的强化机制",
+    "question": "位错交滑移的出现通常会导致：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "材料的强度增加，因为位错的滑移受到限制"
+      },
+      {
+        "label": "B",
+        "text": "材料的塑性提高，因为位错可以自由滑移"
+      },
+      {
+        "label": "C",
+        "text": "材料的硬度下降，因为位错密度降低"
+      },
+      {
+        "label": "D",
+        "text": "材料的导电性能显著提升"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 232,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "碳在铁中的溶解行为",
+    "question": "碳在奥氏体中的溶解度远高于铁素体中的溶解度，这一现象的主要原因是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "面心立方结构的晶格间隙更大"
+      },
+      {
+        "label": "B",
+        "text": "体心立方结构的晶格间隙更大"
+      },
+      {
+        "label": "C",
+        "text": "奥氏体比铁素体更稳定"
+      },
+      {
+        "label": "D",
+        "text": "奥氏体具有更高的强度"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 233,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "孪晶的强化作用",
+    "question": "孪晶在金属材料中的强化作用主要体现在：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高位错密度，增加塑性"
+      },
+      {
+        "label": "B",
+        "text": "阻碍位错的运动，提高材料的强度"
+      },
+      {
+        "label": "C",
+        "text": "增加晶粒尺寸，降低硬度"
+      },
+      {
+        "label": "D",
+        "text": "提高材料的导热性能"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 234,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "动态再结晶对材料的影响",
+    "question": "动态再结晶在热加工过程中对金属性能的主要影响是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "增加晶粒尺寸，提高硬度"
+      },
+      {
+        "label": "B",
+        "text": "细化晶粒，提高韧性和延展性"
+      },
+      {
+        "label": "C",
+        "text": "降低位错密度，降低强度"
+      },
+      {
+        "label": "D",
+        "text": "提高导电性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 235,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "铁素体的晶体结构",
+    "question": "铁素体的晶体结构是什么？",
+    "answers": [
+      {
+        "label": "A",
+        "text": "体心立方（BCC）"
+      },
+      {
+        "label": "B",
+        "text": "面心立方（FCC）"
+      },
+      {
+        "label": "C",
+        "text": "六方密排（HCP）"
+      },
+      {
+        "label": "D",
+        "text": "四方晶系"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 236,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "奥氏体的晶体结构",
+    "question": "奥氏体在钢中的晶体结构是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "体心立方（BCC）"
+      },
+      {
+        "label": "B",
+        "text": "面心立方（FCC）"
+      },
+      {
+        "label": "C",
+        "text": "六方密排（HCP）"
+      },
+      {
+        "label": "D",
+        "text": "四方晶系"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 237,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "马氏体的特点",
+    "question": "马氏体的晶体结构通常是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "体心立方（BCC）"
+      },
+      {
+        "label": "B",
+        "text": "面心立方（FCC）"
+      },
+      {
+        "label": "C",
+        "text": "体心四方（BCT）"
+      },
+      {
+        "label": "D",
+        "text": "六方密排（HCP）"
+      }
+    ],
+    "rightanswer": "C",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 238,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "位错的类型",
+    "question": "金属材料中常见的位错类型是：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "螺位错和刃位错"
+      },
+      {
+        "label": "B",
+        "text": "孔洞和裂纹"
+      },
+      {
+        "label": "C",
+        "text": "晶界和孪晶"
+      },
+      {
+        "label": "D",
+        "text": "空位和间隙原子"
+      }
+    ],
+    "rightanswer": "A",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 239,
+    "source": "4_热处理知识问答.md"
+  },
+  {
+    "type": "knowledge_qa",
+    "title": "固溶强化的本质",
+    "question": "固溶强化的本质是通过合金元素的溶解来：",
+    "answers": [
+      {
+        "label": "A",
+        "text": "提高材料的导电性"
+      },
+      {
+        "label": "B",
+        "text": "阻碍位错的运动，增加强度"
+      },
+      {
+        "label": "C",
+        "text": "增加晶粒尺寸"
+      },
+      {
+        "label": "D",
+        "text": "提高塑性"
+      }
+    ],
+    "rightanswer": "B",
+    "category": "1.1目的与定义：了解热处理的基本定义、主要目的和应用领域。",
+    "difficulty": "知识问答",
+    "id": 240,
+    "source": "4_热处理知识问答.md"
+  }
+]
